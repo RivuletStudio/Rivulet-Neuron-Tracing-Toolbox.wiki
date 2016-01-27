@@ -19,8 +19,6 @@ A vaa3d version of the Rivulet tracing algorithm is also available at [rivuletv3
 
 We will provide the first ready to install package for different platforms very soon.
 
-Libraries
-========
 An example tracing process:
   
 ![trace](https://github.com/lsqshr/Rivulet-Neuron-Tracing-Toolbox/blob/master/traceplot.gif)
@@ -59,8 +57,6 @@ Some of the key files to tweak if you are interested in the implementation detai
 `./util/ addbranch2tree`: add a newly discovered neuron branch to the main trunk
 `./lib/snake/mainsnake/somagrowth.m': the main routine of soma detection
 
-References
-==========
 Thanks to the following open-sourced libraries which are used now or historically: 
 
 [Snake Link](https://github.com/pmneila/morphsnakes)
