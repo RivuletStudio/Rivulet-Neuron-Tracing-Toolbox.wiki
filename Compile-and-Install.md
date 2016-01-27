@@ -17,4 +17,4 @@ It requires a full installation of Matlab with the support of the image processi
 1. Download the correct package that matches your platform at [mlappinstall]()
 1. Navigate to the downloaded `*.mlappinstall` in Matlab and double click it.
 
-If everything goes well, you can expect to see Rivulet in your installed Matlab apps. If you cannot see it, it would be very kind of your to let us know by submitting an [issue] (https://github.com/lsqshr/Rivulet-Neuron-Tracing-Toolbox/issues) or make a pull request.
+If everything goes well, you can expect to see Rivulet in your installed Matlab apps. If you cannot see it, it would be very kind of your to let us know by submitting an [issue] (https://github.com/lsqshr/Rivulet-Neuron-Tracing-Toolbox/issues) or make a pull request. Let's make it a flexible tool accessible for all researchers.
