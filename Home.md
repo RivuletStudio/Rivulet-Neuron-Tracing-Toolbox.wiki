@@ -19,7 +19,7 @@ A vaa3d version of the Rivulet tracing algorithm is also available at [rivuletv3
 
 We will provide the first ready to install package for different platforms very soon.
 
-Examples
+Libraries
 ========
 An example tracing process:
   
