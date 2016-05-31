@@ -37,13 +37,16 @@
     * **Connect** the threshold of connecting tracing part into swc tree
     * **Length** the shortest branch we have in our swc tree
     * **Trace button** : Press it, Rivulet start to trace. It is that simple. Believe it or not?
-2. **Friendly reminder** : If you need help about specfic button, put your mouse on the name of button. And hang on a  few seconds and magic will show. The text are marked as green are the pararmeters you might consider to change to achieve best result. The text marked as aureate means that you may not consider changing it if you are are an expert.
+
+2. **Friendly reminder** : If you need help about specific button, a hint will be shown after you put your mouse cursor on a button for a while. The text are marked as green are the parameters you might consider to change to achieve best result. 
+
 3. **Tracing visualisation explanation**
   * **Red Sphere** : represents the startig point of each rivulet back tracing. 
   As you may already notice, most of rivulet tracing starts from the axon terminal or the dendrites termini of
   neuron.
   * **Blue Line** : represents the traced path of neuron.
   * **Red Line** : represents the swc structure ignoring the radius. We ignored radius deliberately to reveal the all potentialmiswiring connections.
+
 4. **Soma detection visualisation explanation**
   * **Blue particles swarm** : represents the growing soma.
   * **Red particles swarm** : represents the foreground neuron signal.  
