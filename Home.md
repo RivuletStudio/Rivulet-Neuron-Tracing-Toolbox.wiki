@@ -7,7 +7,7 @@ Rivulet is a Matlab GUI App for automatic reconstruction of single neuron cells.
 
 Please cite the following paper for research use of Rivulet:
 
-* Siqi Liu, Donghao Zhang, Sidong Liu, Dagan Feng, Hanchuan Peng, Weidong Cai, 
+*Siqi Liu, Donghao Zhang, Sidong Liu, Dagan Feng, Hanchuan Peng, Weidong Cai, 
 "Rivulet: 3D Neuron Morphology Tracing with Iterative Back-Tracking", 
 Neuroinformatics, 2016.*
 
