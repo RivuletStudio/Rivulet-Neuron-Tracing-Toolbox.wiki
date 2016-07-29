@@ -20,6 +20,7 @@ It requires a full installation of Matlab with the support of the image processi
 1. Double click the generated `Rivulet.mlappinstall` file. Select 'install'.
 ![](https://dl.dropboxusercontent.com/u/62844974/RivuletWIKI/findinstall.png)
 ![](https://dl.dropboxusercontent.com/u/62844974/RivuletWIKI/installwindow.png)
+
 Now you see it here:
 ![](https://dl.dropboxusercontent.com/u/62844974/RivuletWIKI/app.png)
 ![](https://dl.dropboxusercontent.com/u/62844974/RivuletWIKI/final.png)
