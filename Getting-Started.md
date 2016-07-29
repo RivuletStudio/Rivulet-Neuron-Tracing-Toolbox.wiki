@@ -8,13 +8,21 @@ It requires a full installation of Matlab with the support of the image processi
 
 1. `git clone https://github.com/lsqshr/Rivulet-Neuron-Tracing-Toolbox.git`
 1. Navigate to the root directory of the Rivulet folder in Matlab
-
+![](https://dl.dropboxusercontent.com/u/62844974/RivuletWIKI/cd.png)
 1. In matlab console, run `mexall`. Then all the mex files should have been compiled
+![](https://dl.dropboxusercontent.com/u/62844974/RivuletWIKI/mex.png)
 1. In matlab console, cd `../../../` to get back to the project root
 1. In matlab console, run `open Rivulet.prj`. 
+![](https://dl.dropboxusercontent.com/u/62844974/RivuletWIKI/openprj.png)
 1. In the `Files included through analysis` panel, click the button `Refresh dependencies`. Then click the `Package` button.
+![](https://dl.dropboxusercontent.com/u/62844974/RivuletWIKI/package1.png)
+![](https://dl.dropboxusercontent.com/u/62844974/RivuletWIKI/package2.png)
 1. Double click the generated `Rivulet.mlappinstall` file. Select 'install'.
-
+![](https://dl.dropboxusercontent.com/u/62844974/RivuletWIKI/findinstall.png)
+![](https://dl.dropboxusercontent.com/u/62844974/RivuletWIKI/installwindow.png)
+Now you see it here:
+![](https://dl.dropboxusercontent.com/u/62844974/RivuletWIKI/app.png)
+![](https://dl.dropboxusercontent.com/u/62844974/RivuletWIKI/final.png)
 
 ## To install from precompiled package
 
